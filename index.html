@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="bg">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StayVault - Описание, Privacy Policy и Terms</title>
+  <meta name="description" content="StayVault е мобилно приложение за локално съхранение на данни от резервации и гости.">
+  <style>
+    :root {
+      --green: #1d9e75;
+      --green-dark: #0f6e56;
+      --ink: #14231f;
+      --muted: #66756f;
+      --line: #dfe8e4;
+      --soft: #eef8f4;
+      --bg: #f7faf8;
+      --white: #ffffff;
+      --danger: #a32d2d;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    a {
+      color: var(--green-dark);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .page {
+      margin: 0 auto;
+      max-width: 1040px;
+      padding: 24px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #ffffff 0%, #e8f8f1 100%);
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      box-shadow: 0 18px 50px rgba(20, 35, 31, 0.08);
+      overflow: hidden;
+      padding: 44px;
+      position: relative;
+    }
+
+    .hero:after {
+      background: rgba(29, 158, 117, 0.09);
+      border-radius: 999px;
+      content: "";
+      height: 260px;
+      position: absolute;
+      right: -80px;
+      top: -80px;
+      width: 260px;
+    }
+
+    .badge {
+      background: var(--soft);
+      border-radius: 999px;
+      color: var(--green-dark);
+      display: inline-flex;
+      font-size: 13px;
+      font-weight: 800;
+      margin-bottom: 18px;
+      padding: 6px 12px;
+    }
+
+    h1 {
+      font-size: clamp(34px, 7vw, 64px);
+      letter-spacing: -2px;
+      line-height: 1;
+      margin-bottom: 18px;
+      max-width: 720px;
+    }
+
+    h2 {
+      font-size: 28px;
+      letter-spacing: -0.6px;
+      margin-bottom: 14px;
+    }
+
+    h3 {
+      font-size: 18px;
+      margin-bottom: 8px;
+      margin-top: 18px;
+    }
+
+    p {
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+
+    .lead {
+      color: #40514b;
+      font-size: 19px;
+      max-width: 740px;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 26px;
+    }
+
+    .button {
+      align-items: center;
+      border-radius: 14px;
+      display: inline-flex;
+      font-weight: 800;
+      justify-content: center;
+      padding: 13px 18px;
+    }
+
+    .button.primary {
+      background: var(--green);
+      color: var(--white);
+    }
+
+    .button.secondary {
+      background: var(--white);
+      border: 1px solid var(--line);
+      color: var(--ink);
+    }
+
+    .grid {
+      display: grid;
+      gap: 16px;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      margin-top: 24px;
+    }
+
+    .card,
+    .section {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 24px;
+    }
+
+    .card strong {
+      color: var(--ink);
+      display: block;
+      font-size: 17px;
+      margin-bottom: 8px;
+    }
+
+    .section {
+      margin-top: 18px;
+    }
+
+    .section ul {
+      color: var(--muted);
+      margin-bottom: 10px;
+      padding-left: 20px;
+    }
+
+    .section li {
+      margin-bottom: 8px;
+    }
+
+    .price {
+      align-items: baseline;
+      display: flex;
+      gap: 8px;
+      margin: 10px 0;
+    }
+
+    .price strong {
+      color: var(--green-dark);
+      font-size: 28px;
+    }
+
+    .notice {
+      background: #fff7e8;
+      border: 1px solid #f3d7a4;
+      border-radius: 18px;
+      color: #73521d;
+      margin-top: 18px;
+      padding: 16px;
+    }
+
+    .danger {
+      color: var(--danger);
+      font-weight: 800;
+    }
+
+    .footer {
+      color: var(--muted);
+      font-size: 13px;
+      padding: 28px 4px 10px;
+      text-align: center;
+    }
+
+    .toc {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 22px;
+    }
+
+    .toc a {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      color: var(--ink);
+      font-size: 14px;
+      padding: 8px 12px;
+    }
+
+    @media (max-width: 760px) {
+      .page {
+        padding: 14px;
+      }
+
+      .hero {
+        padding: 28px;
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section class="hero">
+      <span class="badge">StayVault · лични данни, пазени локално</span>
+      <h1>Сигурен дневник за гости и резервации.</h1>
+      <p class="lead">
+        StayVault помага на собственици и управители на апартаменти под наем да съхраняват нужните данни от лични документи
+        на гости по организиран начин, директно на телефона.
+      </p>
+      <div class="actions">
+        <a class="button primary" href="#privacy">Privacy Policy</a>
+        <a class="button secondary" href="#terms">Terms of Use</a>
+      </div>
+      <nav class="toc" aria-label="Секции">
+        <a href="#about">Описание</a>
+        <a href="#features">Функции</a>
+        <a href="#pricing">Цени</a>
+        <a href="#privacy">Поверителност</a>
+        <a href="#terms">Условия</a>
+      </nav>
+    </section>
+
+    <section class="grid" id="features">
+      <article class="card">
+        <strong>Локално съхранение</strong>
+        <p>Данните се пазят на устройството. Приложението е проектирано така, че снимките и записите да не се изпращат към външен сървър.</p>
+      </article>
+      <article class="card">
+        <strong>Снимка или сканиране</strong>
+        <p>Може да се заснеме лична карта с камера или да се качи снимка от галерията за по-бързо попълване на информация.</p>
+      </article>
+      <article class="card">
+        <strong>Backup при смяна на телефон</strong>
+        <p>Има опция за експорт и импорт на архив, когато потребителят смени устройството си.</p>
+      </article>
+    </section>
+
+    <section class="section" id="about">
+      <h2>Описание на приложението</h2>
+      <p>
+        StayVault е мобилно приложение за собственици, домакини и мениджъри на краткосрочни наеми, които трябва да съхраняват
+        данни за гости и нощувки. Приложението позволява добавяне на гост, дата на настаняване, данни от лична карта и снимка
+        на документа, когато това е необходимо според приложимите законови изисквания.
+      </p>
+      <p>
+        Основната идея е чувствителната информация да остане под контрола на потребителя. Записите се пазят локално на телефона,
+        а при смяна на телефон могат да бъдат прехвърлени чрез ръчен backup файл.
+      </p>
+      <div class="notice">
+        StayVault не предоставя правен съвет. Потребителят носи отговорност да използва приложението според приложимото
+        законодателство, включително правилата за защита на личните данни.
+      </div>
+    </section>
+
+    <section class="section" id="pricing">
+      <h2>Цени</h2>
+      <p>Първият запис в приложението е безплатен. За повече записи е необходим абонамент.</p>
+      <div class="grid">
+        <article class="card">
+          <strong>Безплатно</strong>
+          <div class="price"><strong>0 EUR</strong><span>за 1 запис</span></div>
+          <p>Подходящо за тест на приложението.</p>
+        </article>
+        <article class="card">
+          <strong>Месечен абонамент</strong>
+          <div class="price"><strong>4,99 EUR</strong><span>/ месец</span></div>
+          <p>За активна употреба без годишен ангажимент.</p>
+        </article>
+        <article class="card">
+          <strong>Годишен абонамент</strong>
+          <div class="price"><strong>29,99 EUR</strong><span>/ година</span></div>
+          <p>По-добра цена за редовна употреба.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="privacy">
+      <h2>Privacy Policy / Политика за поверителност</h2>
+      <p><strong>Последна актуализация:</strong> 28 май 2026 г.</p>
+
+      <h3>1. Какви данни може да съхранява приложението</h3>
+      <ul>
+        <li>Имена на гост.</li>
+        <li>ЕГН или друг идентификационен номер, когато е приложимо.</li>
+        <li>Номер на лична карта или документ за самоличност.</li>
+        <li>Гражданство, дата на раждане и дата на настаняване.</li>
+        <li>Снимка на личен документ, ако потребителят избере да я добави.</li>
+      </ul>
+
+      <h3>2. Къде се пазят данните</h3>
+      <p>
+        Данните се пазят локално на устройството на потребителя. Приложението не изисква регистрация в сървър и не изпраща
+        записите към облачна база данни на StayVault.
+      </p>
+
+      <h3>3. Камера и снимки</h3>
+      <p>
+        StayVault използва камерата и достъпа до снимки само когато потребителят избере да заснеме или качи снимка на документ.
+        Тези разрешения се използват за въвеждане и съхранение на запис в приложението.
+      </p>
+
+      <h3>4. Експорт и импорт</h3>
+      <p>
+        При експорт приложението създава backup файл, който може да съдържа лични данни и снимки. Потребителят сам избира къде
+        да запази или изпрати този файл. <span class="danger">Backup файлът трябва да се пази само в сигурно и доверено място.</span>
+      </p>
+
+      <h3>5. Абонаменти и плащания</h3>
+      <p>
+        Ако приложението бъде публикувано в App Store или Google Play, плащанията може да се обработват от съответната платформа
+        или от доставчик на абонаменти. StayVault не съхранява номера на банкови карти в приложението.
+      </p>
+
+      <h3>6. Изтриване на данни</h3>
+      <p>
+        Потребителят може да изтрие отделни записи от приложението. При изтриване на приложението от телефона локално съхранените
+        данни също може да бъдат премахнати според поведението на операционната система.
+      </p>
+
+      <h3>7. Сигурност</h3>
+      <p>
+        Приложението използва локално съхранение и механизми за защита на устройството. Въпреки това нито една технология не
+        гарантира абсолютна сигурност. Потребителят трябва да пази телефона си заключен и да не споделя backup файлове с
+        неоторизирани лица.
+      </p>
+
+      <h3>8. Контакт</h3>
+      <p>
+        За въпроси относно поверителността добавете реален контакт: <a href="mailto:support@example.com">support@example.com</a>.
+      </p>
+    </section>
+
+    <section class="section" id="terms">
+      <h2>Terms of Use / Условия за ползване</h2>
+      <p><strong>Последна актуализация:</strong> 28 май 2026 г.</p>
+
+      <h3>1. Приемане на условията</h3>
+      <p>
+        С използването на StayVault потребителят приема тези условия. Ако не е съгласен с тях, не трябва да използва приложението.
+      </p>
+
+      <h3>2. Предназначение</h3>
+      <p>
+        StayVault е инструмент за организиране и локално съхранение на данни за гости и резервации. Приложението не замества
+        професионална правна, счетоводна или административна консултация.
+      </p>
+
+      <h3>3. Отговорност на потребителя</h3>
+      <ul>
+        <li>Потребителят отговаря за законното събиране и съхранение на лични данни.</li>
+        <li>Потребителят трябва да информира гостите си, когато събира техни лични данни.</li>
+        <li>Потребителят трябва да пази устройството и backup файловете си защитени.</li>
+        <li>Потребителят трябва да изтрива данни, когато вече няма законово основание да ги пази.</li>
+      </ul>
+
+      <h3>4. Абонамент</h3>
+      <p>
+        Един запис може да бъде създаден безплатно. След това приложението може да изисква активен абонамент. Цените са
+        4,99 EUR на месец или 29,99 EUR на година, освен ако в магазина за приложения не е посочено друго.
+      </p>
+
+      <h3>5. Ограничение на отговорността</h3>
+      <p>
+        StayVault се предоставя във вида, в който е наличен. Разработчикът не носи отговорност за загуба на данни, неправилно
+        въведена информация, неправилна употреба или неспазване на законови изисквания от страна на потребителя.
+      </p>
+
+      <h3>6. Промени</h3>
+      <p>
+        Тези условия могат да бъдат променяни при развитие на приложението. Актуалната версия трябва да бъде достъпна в
+        приложението или на официалната страница на StayVault.
+      </p>
+    </section>
+
+    <footer class="footer">
+      © 2026 StayVault. Тази страница е шаблон и трябва да бъде прегледана от юрист преди реално публикуване.
+    </footer>
+  </main>
+</body>
+</html>
